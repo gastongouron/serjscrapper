@@ -1,0 +1,26 @@
+{
+  "name": "serjscrapper",
+  "version": "1.0.0",
+  "description": "Email finder CLI - Scrape professional emails from web based on CSV contact data",
+  "main": "scraper.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node scraper.js",
+    "postinstall": "npx playwright install chromium"
+  },
+  "keywords": [
+    "email",
+    "scraper",
+    "csv",
+    "prospection"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "csv-parse": "^5.5.6",
+    "csv-stringify": "^6.5.0",
+    "playwright": "^1.40.0"
+  }
+}
